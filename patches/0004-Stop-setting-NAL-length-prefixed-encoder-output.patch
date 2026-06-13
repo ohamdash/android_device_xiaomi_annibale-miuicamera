@@ -1,0 +1,26 @@
+From acfb6674df220fe7246c782f8371e76249e87213 Mon Sep 17 00:00:00 2001
+From: AdarshGrewal <adarshgrewal@gmail.com>
+Date: Sat, 13 Jun 2026 18:00:24 +0700
+Subject: [PATCH 4/6] Stop setting NAL length-prefixed encoder output
+
+Change-Id: I4c0e48216cc8f368e0204da96b00de877b7090c1
+---
+ smali/xb/f.smali | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/smali/xb/f.smali b/smali/xb/f.smali
+index 84720156..d4fbb4c3 100644
+--- a/smali/xb/f.smali
++++ b/smali/xb/f.smali
+@@ -789,7 +789,7 @@
+ 
+     iget-boolean v5, v4, Lxb/p;->y:Z
+ 
+-    if-eqz v5, :cond_17
++    goto :cond_17
+ 
+     iget v5, v4, Lxb/p;->l:I
+ 
+-- 
+2.43.0
+
