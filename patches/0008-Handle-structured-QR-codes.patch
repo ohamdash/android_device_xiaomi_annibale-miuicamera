@@ -1,0 +1,1876 @@
+diff --git a/smali_classes2/com/xiaomi/camera/qr/QrResultDialog$0.smali b/smali_classes2/com/xiaomi/camera/qr/QrResultDialog$0.smali
+new file mode 100644
+index 0000000..c0b6e96
+--- /dev/null
++++ b/smali_classes2/com/xiaomi/camera/qr/QrResultDialog$0.smali
+@@ -0,0 +1,48 @@
++.class public final synthetic Lcom/xiaomi/camera/qr/QrResultDialog$0;
++.super Ljava/lang/Object;
++.source "D8$$SyntheticClass"
++
++# interfaces
++.implements Landroid/content/DialogInterface$OnClickListener;
++
++
++# annotations
++.annotation runtime Lcom/android/tools/r8/annotations/LambdaMethod;
++    holder = "Lcom/xiaomi/camera/qr/QrResultDialog;"
++    method = "lambda$show$0"
++    proto = "(Landroid/app/Activity;Ljava/lang/String;Landroid/content/DialogInterface;I)V"
++.end annotation
++
++
++# instance fields
++.field public final synthetic f$0:Landroid/app/Activity;
++
++.field public final synthetic f$1:Ljava/lang/String;
++
++
++# direct methods
++.method public synthetic constructor <init>(Landroid/app/Activity;Ljava/lang/String;)V
++    .locals 0
++
++    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
++
++    iput-object p1, p0, Lcom/xiaomi/camera/qr/QrResultDialog$0;->f$0:Landroid/app/Activity;
++
++    iput-object p2, p0, Lcom/xiaomi/camera/qr/QrResultDialog$0;->f$1:Ljava/lang/String;
++
++    return-void
++.end method
++
++
++# virtual methods
++.method public final onClick(Landroid/content/DialogInterface;I)V
++    .locals 2
++
++    iget-object v0, p0, Lcom/xiaomi/camera/qr/QrResultDialog$0;->f$0:Landroid/app/Activity;
++
++    iget-object v1, p0, Lcom/xiaomi/camera/qr/QrResultDialog$0;->f$1:Ljava/lang/String;
++
++    invoke-static {v0, v1, p1, p2}, Lcom/xiaomi/camera/qr/QrResultDialog;->lambda$show$0(Landroid/app/Activity;Ljava/lang/String;Landroid/content/DialogInterface;I)V
++
++    return-void
++.end method
+diff --git a/smali_classes2/com/xiaomi/camera/qr/QrResultDialog$1.smali b/smali_classes2/com/xiaomi/camera/qr/QrResultDialog$1.smali
+new file mode 100644
+index 0000000..08dc395
+--- /dev/null
++++ b/smali_classes2/com/xiaomi/camera/qr/QrResultDialog$1.smali
+@@ -0,0 +1,48 @@
++.class public final synthetic Lcom/xiaomi/camera/qr/QrResultDialog$1;
++.super Ljava/lang/Object;
++.source "D8$$SyntheticClass"
++
++# interfaces
++.implements Landroid/content/DialogInterface$OnClickListener;
++
++
++# annotations
++.annotation runtime Lcom/android/tools/r8/annotations/LambdaMethod;
++    holder = "Lcom/xiaomi/camera/qr/QrResultDialog;"
++    method = "lambda$action$2"
++    proto = "(Landroid/app/Activity;Landroid/content/Intent;Landroid/content/DialogInterface;I)V"
++.end annotation
++
++
++# instance fields
++.field public final synthetic f$0:Landroid/app/Activity;
++
++.field public final synthetic f$1:Landroid/content/Intent;
++
++
++# direct methods
++.method public synthetic constructor <init>(Landroid/app/Activity;Landroid/content/Intent;)V
++    .locals 0
++
++    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
++
++    iput-object p1, p0, Lcom/xiaomi/camera/qr/QrResultDialog$1;->f$0:Landroid/app/Activity;
++
++    iput-object p2, p0, Lcom/xiaomi/camera/qr/QrResultDialog$1;->f$1:Landroid/content/Intent;
++
++    return-void
++.end method
++
++
++# virtual methods
++.method public final onClick(Landroid/content/DialogInterface;I)V
++    .locals 2
++
++    iget-object v0, p0, Lcom/xiaomi/camera/qr/QrResultDialog$1;->f$0:Landroid/app/Activity;
++
++    iget-object v1, p0, Lcom/xiaomi/camera/qr/QrResultDialog$1;->f$1:Landroid/content/Intent;
++
++    invoke-static {v0, v1, p1, p2}, Lcom/xiaomi/camera/qr/QrResultDialog;->lambda$action$2(Landroid/app/Activity;Landroid/content/Intent;Landroid/content/DialogInterface;I)V
++
++    return-void
++.end method
+diff --git a/smali_classes2/com/xiaomi/camera/qr/QrResultDialog$2.smali b/smali_classes2/com/xiaomi/camera/qr/QrResultDialog$2.smali
+new file mode 100644
+index 0000000..17b12b9
+--- /dev/null
++++ b/smali_classes2/com/xiaomi/camera/qr/QrResultDialog$2.smali
+@@ -0,0 +1,48 @@
++.class public final synthetic Lcom/xiaomi/camera/qr/QrResultDialog$2;
++.super Ljava/lang/Object;
++.source "D8$$SyntheticClass"
++
++# interfaces
++.implements Landroid/content/DialogInterface$OnClickListener;
++
++
++# annotations
++.annotation runtime Lcom/android/tools/r8/annotations/LambdaMethod;
++    holder = "Lcom/xiaomi/camera/qr/QrResultDialog;"
++    method = "lambda$showWifi$1"
++    proto = "(Landroid/app/Activity;Landroid/content/Intent;Landroid/content/DialogInterface;I)V"
++.end annotation
++
++
++# instance fields
++.field public final synthetic f$0:Landroid/app/Activity;
++
++.field public final synthetic f$1:Landroid/content/Intent;
++
++
++# direct methods
++.method public synthetic constructor <init>(Landroid/app/Activity;Landroid/content/Intent;)V
++    .locals 0
++
++    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
++
++    iput-object p1, p0, Lcom/xiaomi/camera/qr/QrResultDialog$2;->f$0:Landroid/app/Activity;
++
++    iput-object p2, p0, Lcom/xiaomi/camera/qr/QrResultDialog$2;->f$1:Landroid/content/Intent;
++
++    return-void
++.end method
++
++
++# virtual methods
++.method public final onClick(Landroid/content/DialogInterface;I)V
++    .locals 2
++
++    iget-object v0, p0, Lcom/xiaomi/camera/qr/QrResultDialog$2;->f$0:Landroid/app/Activity;
++
++    iget-object v1, p0, Lcom/xiaomi/camera/qr/QrResultDialog$2;->f$1:Landroid/content/Intent;
++
++    invoke-static {v0, v1, p1, p2}, Lcom/xiaomi/camera/qr/QrResultDialog;->lambda$showWifi$1(Landroid/app/Activity;Landroid/content/Intent;Landroid/content/DialogInterface;I)V
++
++    return-void
++.end method
+diff --git a/smali_classes2/com/xiaomi/camera/qr/QrResultDialog.smali b/smali_classes2/com/xiaomi/camera/qr/QrResultDialog.smali
+index 83742ac..55b9f65 100644
+--- a/smali_classes2/com/xiaomi/camera/qr/QrResultDialog.smali
++++ b/smali_classes2/com/xiaomi/camera/qr/QrResultDialog.smali
+@@ -1,159 +1,1601 @@
+ .class public final Lcom/xiaomi/camera/qr/QrResultDialog;
+ .super Ljava/lang/Object;
+-.implements Landroid/content/DialogInterface$OnClickListener;
++.source "QrResultDialog.java"
+ 
+-.field private final activity:Landroid/app/Activity;
+-.field private final result:Ljava/lang/String;
+-.field private final link:Landroid/net/Uri;
+ 
+-.method private constructor <init>(Landroid/app/Activity;Ljava/lang/String;Landroid/net/Uri;)V
++# static fields
++.field private static final SETTINGS_PACKAGE:Ljava/lang/String; = "com.android.settings"
++
++.field private static final WIFI_REQUEST:I = 0x7166
++
++
++# direct methods
++.method private constructor <init>()V
+     .locals 0
+ 
+     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+-    iput-object p1, p0, Lcom/xiaomi/camera/qr/QrResultDialog;->activity:Landroid/app/Activity;
+-    iput-object p2, p0, Lcom/xiaomi/camera/qr/QrResultDialog;->result:Ljava/lang/String;
+-    iput-object p3, p0, Lcom/xiaomi/camera/qr/QrResultDialog;->link:Landroid/net/Uri;
++
+     return-void
+ .end method
+ 
+-.method public static show(Landroid/app/Activity;Ljava/lang/String;)V
+-    .locals 4
++.method private static action(Landroid/app/AlertDialog$Builder;Landroid/app/Activity;Ljava/lang/String;Landroid/content/Intent;)V
++    .locals 1
+ 
+-    invoke-static {p1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+-    move-result v0
+-    if-nez v0, :done
++    new-instance v0, Lcom/xiaomi/camera/qr/QrResultDialog$1;
+ 
+-    invoke-virtual {p0}, Landroid/app/Activity;->isFinishing()Z
+-    move-result v0
+-    if-nez v0, :done
++    invoke-direct {v0, p1, p3}, Lcom/xiaomi/camera/qr/QrResultDialog$1;-><init>(Landroid/app/Activity;Landroid/content/Intent;)V
+ 
+-    invoke-virtual {p0}, Landroid/app/Activity;->isDestroyed()Z
+-    move-result v0
+-    if-nez v0, :done
++    invoke-virtual {p0, p2, v0}, Landroid/app/AlertDialog$Builder;->setPositiveButton(Ljava/lang/CharSequence;Landroid/content/DialogInterface$OnClickListener;)Landroid/app/AlertDialog$Builder;
++
++    return-void
++.end method
++
++.method private static addRows(Ljava/util/ArrayList;Ljava/lang/String;Ljava/lang/String;[Ljava/lang/String;[Ljava/lang/String;)V
++    .locals 5
++    .annotation system Ldalvik/annotation/Signature;
++        value = {
++            "(",
++            "Ljava/util/ArrayList<",
++            "Landroid/content/ContentValues;",
++            ">;",
++            "Ljava/lang/String;",
++            "Ljava/lang/String;",
++            "[",
++            "Ljava/lang/String;",
++            "[",
++            "Ljava/lang/String;",
++            ")V"
++        }
++    .end annotation
++
++    if-nez p3, :cond_3
++
++    return-void
++
++    :cond_3
++    const/4 v0, 0x0
++
++    move v1, v0
++
++    :goto_5
++    array-length v2, p3
++
++    if-ge v1, v2, :cond_43
++
++    aget-object v2, p3, v1
++
++    invoke-static {v2}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
++
++    move-result v2
++
++    if-eqz v2, :cond_11
++
++    goto :goto_40
++
++    :cond_11
++    new-instance v2, Landroid/content/ContentValues;
++
++    invoke-direct {v2}, Landroid/content/ContentValues;-><init>()V
++
++    const-string v3, "mimetype"
++
++    invoke-virtual {v2, v3, p1}, Landroid/content/ContentValues;->put(Ljava/lang/String;Ljava/lang/String;)V
++
++    aget-object v3, p3, v1
++
++    invoke-virtual {v2, p2, v3}, Landroid/content/ContentValues;->put(Ljava/lang/String;Ljava/lang/String;)V
++
++    if-eqz p4, :cond_3d
++
++    array-length v3, p4
++
++    if-ge v1, v3, :cond_3d
++
++    aget-object v3, p4, v1
++
++    invoke-static {v3}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
++
++    move-result v3
++
++    if-nez v3, :cond_3d
++
++    const-string v3, "data2"
++
++    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
++
++    move-result-object v4
++
++    invoke-virtual {v2, v3, v4}, Landroid/content/ContentValues;->put(Ljava/lang/String;Ljava/lang/Integer;)V
++
++    const-string v3, "data3"
++
++    aget-object v4, p4, v1
++
++    invoke-virtual {v2, v3, v4}, Landroid/content/ContentValues;->put(Ljava/lang/String;Ljava/lang/String;)V
++
++    :cond_3d
++    invoke-virtual {p0, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
++
++    :goto_40
++    add-int/lit8 v1, v1, 0x1
++
++    goto :goto_5
++
++    :cond_43
++    return-void
++.end method
++
++.method private static baseDialog(Landroid/app/Activity;Ljava/lang/String;)Landroid/app/AlertDialog$Builder;
++    .locals 1
+ 
+     new-instance v0, Landroid/app/AlertDialog$Builder;
++
+     invoke-direct {v0, p0}, Landroid/app/AlertDialog$Builder;-><init>(Landroid/content/Context;)V
+ 
+-    const-string v1, "QR code"
+-    invoke-virtual {v0, v1}, Landroid/app/AlertDialog$Builder;->setTitle(Ljava/lang/CharSequence;)Landroid/app/AlertDialog$Builder;
+-    invoke-virtual {v0, p1}, Landroid/app/AlertDialog$Builder;->setMessage(Ljava/lang/CharSequence;)Landroid/app/AlertDialog$Builder;
++    invoke-virtual {v0, p1}, Landroid/app/AlertDialog$Builder;->setTitle(Ljava/lang/CharSequence;)Landroid/app/AlertDialog$Builder;
+ 
+-    const/4 v1, 0x0
+-    const v2, 0x1040000 # android.R.string.cancel
+-    invoke-virtual {v0, v2, v1}, Landroid/app/AlertDialog$Builder;->setNegativeButton(ILandroid/content/DialogInterface$OnClickListener;)Landroid/app/AlertDialog$Builder;
++    move-result-object p0
+ 
+-    new-instance v2, Lcom/xiaomi/camera/qr/QrResultDialog;
+-    invoke-direct {v2, p0, p1, v1}, Lcom/xiaomi/camera/qr/QrResultDialog;-><init>(Landroid/app/Activity;Ljava/lang/String;Landroid/net/Uri;)V
+-    const v3, 0x1040001 # android.R.string.copy
+-    invoke-virtual {v0, v3, v2}, Landroid/app/AlertDialog$Builder;->setNeutralButton(ILandroid/content/DialogInterface$OnClickListener;)Landroid/app/AlertDialog$Builder;
++    const/high16 p1, 0x1040000
+ 
+-    invoke-static {p1}, Lcom/xiaomi/camera/qr/QrResultDialog;->webLink(Ljava/lang/String;)Landroid/net/Uri;
+-    move-result-object v1
+-    if-eqz v1, :show_dialog
++    const/4 v0, 0x0
+ 
+-    new-instance v2, Lcom/xiaomi/camera/qr/QrResultDialog;
+-    invoke-direct {v2, p0, p1, v1}, Lcom/xiaomi/camera/qr/QrResultDialog;-><init>(Landroid/app/Activity;Ljava/lang/String;Landroid/net/Uri;)V
+-    const-string v3, "Open link"
+-    invoke-virtual {v0, v3, v2}, Landroid/app/AlertDialog$Builder;->setPositiveButton(Ljava/lang/CharSequence;Landroid/content/DialogInterface$OnClickListener;)Landroid/app/AlertDialog$Builder;
++    invoke-virtual {p0, p1, v0}, Landroid/app/AlertDialog$Builder;->setNegativeButton(ILandroid/content/DialogInterface$OnClickListener;)Landroid/app/AlertDialog$Builder;
+ 
+-    :show_dialog
+-    invoke-virtual {v0}, Landroid/app/AlertDialog$Builder;->show()Landroid/app/AlertDialog;
++    move-result-object p0
+ 
+-    :done
+-    return-void
++    return-object p0
+ .end method
+ 
+-.method private static webLink(Ljava/lang/String;)Landroid/net/Uri;
++.method private static birthday(Ljava/lang/String;)Ljava/lang/String;
+     .locals 3
+ 
+-    invoke-virtual {p0}, Ljava/lang/String;->trim()Ljava/lang/String;
++    invoke-static {p0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
++
++    move-result v0
++
++    const/4 v1, 0x0
++
++    if-eqz v0, :cond_8
++
++    return-object v1
++
++    :cond_8
++    :try_start_8
++    invoke-virtual {p0}, Ljava/lang/String;->length()I
++
++    move-result v0
++
++    const/16 v2, 0x8
++
++    if-ne v0, v2, :cond_13
++
++    sget-object v0, Ljava/time/format/DateTimeFormatter;->BASIC_ISO_DATE:Ljava/time/format/DateTimeFormatter;
++
++    goto :goto_15
++
++    :cond_13
++    sget-object v0, Ljava/time/format/DateTimeFormatter;->ISO_LOCAL_DATE:Ljava/time/format/DateTimeFormatter;
++
++    :goto_15
++    invoke-static {p0, v0}, Ljava/time/LocalDate;->parse(Ljava/lang/CharSequence;Ljava/time/format/DateTimeFormatter;)Ljava/time/LocalDate;
++
+     move-result-object p0
+-    invoke-static {p0}, Landroid/net/Uri;->parse(Ljava/lang/String;)Landroid/net/Uri;
+-    move-result-object v0
+-    invoke-virtual {v0}, Landroid/net/Uri;->normalizeScheme()Landroid/net/Uri;
++
++    invoke-virtual {p0}, Ljava/time/LocalDate;->toString()Ljava/lang/String;
++
++    move-result-object p0
++    :try_end_1d
++    .catch Ljava/time/format/DateTimeParseException; {:try_start_8 .. :try_end_1d} :catch_1e
++
++    return-object p0
++
++    :catch_1e
++    move-exception p0
++
++    return-object v1
++.end method
++
++.method private static calendarIntent(Lcom/google/zxing/client/result/CalendarParsedResult;)Landroid/content/Intent;
++    .locals 5
++
++    new-instance v0, Landroid/content/Intent;
++
++    const-string v1, "android.intent.action.INSERT"
++
++    sget-object v2, Landroid/provider/CalendarContract$Events;->CONTENT_URI:Landroid/net/Uri;
++
++    invoke-direct {v0, v1, v2}, Landroid/content/Intent;-><init>(Ljava/lang/String;Landroid/net/Uri;)V
++
++    invoke-virtual {p0}, Lcom/google/zxing/client/result/CalendarParsedResult;->getSummary()Ljava/lang/String;
++
++    move-result-object v1
++
++    const-string v2, "title"
++
++    invoke-virtual {v0, v2, v1}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Ljava/lang/String;)Landroid/content/Intent;
++
+     move-result-object v0
+-    invoke-virtual {v0}, Landroid/net/Uri;->getScheme()Ljava/lang/String;
++
++    invoke-virtual {p0}, Lcom/google/zxing/client/result/CalendarParsedResult;->getLocation()Ljava/lang/String;
++
+     move-result-object v1
+ 
+-    const-string v2, "https"
+-    invoke-virtual {v2, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+-    move-result v2
+-    if-nez v2, :check_host
++    const-string v2, "eventLocation"
+ 
+-    const-string v2, "http"
+-    invoke-virtual {v2, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+-    move-result v2
+-    if-eqz v2, :text_only
++    invoke-virtual {v0, v2, v1}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Ljava/lang/String;)Landroid/content/Intent;
++
++    move-result-object v0
++
++    invoke-virtual {p0}, Lcom/google/zxing/client/result/CalendarParsedResult;->getDescription()Ljava/lang/String;
+ 
+-    :check_host
+-    invoke-virtual {v0}, Landroid/net/Uri;->getHost()Ljava/lang/String;
+     move-result-object v1
+-    invoke-static {v1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
++
++    const-string v2, "description"
++
++    invoke-virtual {v0, v2, v1}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Ljava/lang/String;)Landroid/content/Intent;
++
++    move-result-object v0
++
++    invoke-virtual {p0}, Lcom/google/zxing/client/result/CalendarParsedResult;->isStartAllDay()Z
++
+     move-result v1
+-    if-nez v1, :text_only
+ 
+-    invoke-virtual {v0}, Landroid/net/Uri;->getUserInfo()Ljava/lang/String;
++    const-string v2, "allDay"
++
++    invoke-virtual {v0, v2, v1}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Z)Landroid/content/Intent;
++
++    move-result-object v0
++
++    invoke-virtual {p0}, Lcom/google/zxing/client/result/CalendarParsedResult;->getStartTimestamp()J
++
++    move-result-wide v1
++
++    const-string v3, "beginTime"
++
++    invoke-virtual {v0, v3, v1, v2}, Landroid/content/Intent;->putExtra(Ljava/lang/String;J)Landroid/content/Intent;
++
++    move-result-object v0
++
++    invoke-virtual {p0}, Lcom/google/zxing/client/result/CalendarParsedResult;->getEndTimestamp()J
++
++    move-result-wide v1
++
++    invoke-virtual {p0}, Lcom/google/zxing/client/result/CalendarParsedResult;->getStartTimestamp()J
++
++    move-result-wide v3
++
++    cmp-long v1, v1, v3
++
++    if-ltz v1, :cond_50
++
++    const-string v1, "endTime"
++
++    invoke-virtual {p0}, Lcom/google/zxing/client/result/CalendarParsedResult;->getEndTimestamp()J
++
++    move-result-wide v2
++
++    invoke-virtual {v0, v1, v2, v3}, Landroid/content/Intent;->putExtra(Ljava/lang/String;J)Landroid/content/Intent;
++
++    :cond_50
++    invoke-virtual {p0}, Lcom/google/zxing/client/result/CalendarParsedResult;->getAttendees()[Ljava/lang/String;
++
+     move-result-object v1
+-    if-nez v1, :text_only
+-    return-object v0
+ 
+-    :text_only
+-    const/4 v0, 0x0
++    if-eqz v1, :cond_65
++
++    const-string v1, ","
++
++    invoke-virtual {p0}, Lcom/google/zxing/client/result/CalendarParsedResult;->getAttendees()[Ljava/lang/String;
++
++    move-result-object p0
++
++    invoke-static {v1, p0}, Ljava/lang/String;->join(Ljava/lang/CharSequence;[Ljava/lang/CharSequence;)Ljava/lang/String;
++
++    move-result-object p0
++
++    const-string v1, "android.intent.extra.EMAIL"
++
++    invoke-virtual {v0, v1, p0}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Ljava/lang/String;)Landroid/content/Intent;
++
++    :cond_65
+     return-object v0
+ .end method
+ 
+-.method public onClick(Landroid/content/DialogInterface;I)V
+-    .locals 5
++.method private static contactIntent(Lcom/google/zxing/client/result/AddressBookParsedResult;)Landroid/content/Intent;
++    .locals 6
++
++    new-instance v0, Landroid/content/Intent;
++
++    const-string v1, "android.intent.action.INSERT"
++
++    sget-object v2, Landroid/provider/ContactsContract$Contacts;->CONTENT_URI:Landroid/net/Uri;
++
++    invoke-direct {v0, v1, v2}, Landroid/content/Intent;-><init>(Ljava/lang/String;Landroid/net/Uri;)V
+ 
+-    iget-object v0, p0, Lcom/xiaomi/camera/qr/QrResultDialog;->activity:Landroid/app/Activity;
+-    iget-object v1, p0, Lcom/xiaomi/camera/qr/QrResultDialog;->link:Landroid/net/Uri;
+-    if-nez v1, :open_link
++    const-string v1, "full_mode"
++
++    const/4 v2, 0x1
++
++    invoke-virtual {v0, v1, v2}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Z)Landroid/content/Intent;
++
++    move-result-object v0
++
++    invoke-virtual {p0}, Lcom/google/zxing/client/result/AddressBookParsedResult;->getNames()[Ljava/lang/String;
+ 
+-    const-class v1, Landroid/content/ClipboardManager;
+-    invoke-virtual {v0, v1}, Landroid/content/Context;->getSystemService(Ljava/lang/Class;)Ljava/lang/Object;
+     move-result-object v1
+-    check-cast v1, Landroid/content/ClipboardManager;
+-    if-eqz v1, :done
+ 
+-    const-string v2, "QR code"
+-    iget-object v3, p0, Lcom/xiaomi/camera/qr/QrResultDialog;->result:Ljava/lang/String;
+-    invoke-static {v2, v3}, Landroid/content/ClipData;->newPlainText(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Landroid/content/ClipData;
+-    move-result-object v2
++    invoke-static {v1}, Lcom/xiaomi/camera/qr/QrResultDialog;->first([Ljava/lang/String;)Ljava/lang/String;
+ 
+-    # QR payloads may contain credentials. Hide the clipboard preview.
+-    new-instance v3, Landroid/os/PersistableBundle;
+-    invoke-direct {v3}, Landroid/os/PersistableBundle;-><init>()V
+-    const-string v4, "android.content.extra.IS_SENSITIVE"
+-    const/4 p1, 0x1
+-    invoke-virtual {v3, v4, p1}, Landroid/os/BaseBundle;->putBoolean(Ljava/lang/String;Z)V
+-    invoke-virtual {v2}, Landroid/content/ClipData;->getDescription()Landroid/content/ClipDescription;
+-    move-result-object v4
+-    invoke-virtual {v4, v3}, Landroid/content/ClipDescription;->setExtras(Landroid/os/PersistableBundle;)V
+-    invoke-virtual {v1, v2}, Landroid/content/ClipboardManager;->setPrimaryClip(Landroid/content/ClipData;)V
+-    return-void
++    move-result-object v1
+ 
+-    :open_link
+-    new-instance v2, Landroid/content/Intent;
+-    const-string v3, "android.intent.action.VIEW"
+-    invoke-direct {v2, v3, v1}, Landroid/content/Intent;-><init>(Ljava/lang/String;Landroid/net/Uri;)V
+-    const-string v1, "android.intent.category.BROWSABLE"
+-    invoke-virtual {v2, v1}, Landroid/content/Intent;->addCategory(Ljava/lang/String;)Landroid/content/Intent;
+-
+-    :try_start
+-    invoke-virtual {v0, v2}, Landroid/app/Activity;->startActivity(Landroid/content/Intent;)V
+-    :try_end
+-    .catch Landroid/content/ActivityNotFoundException; {:try_start .. :try_end} :unavailable
+-    .catch Ljava/lang/SecurityException; {:try_start .. :try_end} :unavailable
+-    return-void
++    const-string v2, "name"
++
++    invoke-virtual {v0, v2, v1}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Ljava/lang/String;)Landroid/content/Intent;
+ 
+-    :unavailable
+-    move-exception v1
+-    const-string v1, "Couldn’t open this link"
+-    const/4 v2, 0x0
+-    invoke-static {v0, v1, v2}, Landroid/widget/Toast;->makeText(Landroid/content/Context;Ljava/lang/CharSequence;I)Landroid/widget/Toast;
+     move-result-object v0
+-    invoke-virtual {v0}, Landroid/widget/Toast;->show()V
+ 
+-    :done
+-    return-void
++    invoke-virtual {p0}, Lcom/google/zxing/client/result/AddressBookParsedResult;->getPronunciation()Ljava/lang/String;
++
++    move-result-object v1
++
++    const-string v2, "phonetic_name"
++
++    invoke-virtual {v0, v2, v1}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Ljava/lang/String;)Landroid/content/Intent;
++
++    move-result-object v0
++
++    invoke-virtual {p0}, Lcom/google/zxing/client/result/AddressBookParsedResult;->getOrg()Ljava/lang/String;
++
++    move-result-object v1
++
++    const-string v2, "company"
++
++    invoke-virtual {v0, v2, v1}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Ljava/lang/String;)Landroid/content/Intent;
++
++    move-result-object v0
++
++    invoke-virtual {p0}, Lcom/google/zxing/client/result/AddressBookParsedResult;->getTitle()Ljava/lang/String;
++
++    move-result-object v1
++
++    const-string v2, "job_title"
++
++    invoke-virtual {v0, v2, v1}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Ljava/lang/String;)Landroid/content/Intent;
++
++    move-result-object v0
++
++    invoke-virtual {p0}, Lcom/google/zxing/client/result/AddressBookParsedResult;->getNote()Ljava/lang/String;
++
++    move-result-object v1
++
++    const-string v2, "notes"
++
++    invoke-virtual {v0, v2, v1}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Ljava/lang/String;)Landroid/content/Intent;
++
++    move-result-object v0
++
++    new-instance v1, Ljava/util/ArrayList;
++
++    invoke-direct {v1}, Ljava/util/ArrayList;-><init>()V
++
++    nop
++
++    invoke-virtual {p0}, Lcom/google/zxing/client/result/AddressBookParsedResult;->getPhoneNumbers()[Ljava/lang/String;
++
++    move-result-object v2
++
++    invoke-virtual {p0}, Lcom/google/zxing/client/result/AddressBookParsedResult;->getPhoneTypes()[Ljava/lang/String;
++
++    move-result-object v3
++
++    const-string v4, "vnd.android.cursor.item/phone_v2"
++
++    const-string v5, "data1"
++
++    invoke-static {v1, v4, v5, v2, v3}, Lcom/xiaomi/camera/qr/QrResultDialog;->addRows(Ljava/util/ArrayList;Ljava/lang/String;Ljava/lang/String;[Ljava/lang/String;[Ljava/lang/String;)V
++
++    nop
++
++    invoke-virtual {p0}, Lcom/google/zxing/client/result/AddressBookParsedResult;->getEmails()[Ljava/lang/String;
++
++    move-result-object v2
++
++    invoke-virtual {p0}, Lcom/google/zxing/client/result/AddressBookParsedResult;->getEmailTypes()[Ljava/lang/String;
++
++    move-result-object v3
++
++    const-string v4, "vnd.android.cursor.item/email_v2"
++
++    invoke-static {v1, v4, v5, v2, v3}, Lcom/xiaomi/camera/qr/QrResultDialog;->addRows(Ljava/util/ArrayList;Ljava/lang/String;Ljava/lang/String;[Ljava/lang/String;[Ljava/lang/String;)V
++
++    nop
++
++    invoke-virtual {p0}, Lcom/google/zxing/client/result/AddressBookParsedResult;->getAddresses()[Ljava/lang/String;
++
++    move-result-object v2
++
++    invoke-virtual {p0}, Lcom/google/zxing/client/result/AddressBookParsedResult;->getAddressTypes()[Ljava/lang/String;
++
++    move-result-object v3
++
++    const-string v4, "vnd.android.cursor.item/postal-address_v2"
++
++    invoke-static {v1, v4, v5, v2, v3}, Lcom/xiaomi/camera/qr/QrResultDialog;->addRows(Ljava/util/ArrayList;Ljava/lang/String;Ljava/lang/String;[Ljava/lang/String;[Ljava/lang/String;)V
++
++    invoke-virtual {p0}, Lcom/google/zxing/client/result/AddressBookParsedResult;->getURLs()[Ljava/lang/String;
++
++    move-result-object v2
++
++    const-string v3, "vnd.android.cursor.item/website"
++
++    const/4 v4, 0x0
++
++    invoke-static {v1, v3, v5, v2, v4}, Lcom/xiaomi/camera/qr/QrResultDialog;->addRows(Ljava/util/ArrayList;Ljava/lang/String;Ljava/lang/String;[Ljava/lang/String;[Ljava/lang/String;)V
++
++    const-string v2, "vnd.android.cursor.item/nickname"
++
++    invoke-virtual {p0}, Lcom/google/zxing/client/result/AddressBookParsedResult;->getNicknames()[Ljava/lang/String;
++
++    move-result-object v3
++
++    invoke-static {v1, v2, v5, v3, v4}, Lcom/xiaomi/camera/qr/QrResultDialog;->addRows(Ljava/util/ArrayList;Ljava/lang/String;Ljava/lang/String;[Ljava/lang/String;[Ljava/lang/String;)V
++
++    invoke-virtual {p0}, Lcom/google/zxing/client/result/AddressBookParsedResult;->getBirthday()Ljava/lang/String;
++
++    move-result-object p0
++
++    invoke-static {p0}, Lcom/xiaomi/camera/qr/QrResultDialog;->birthday(Ljava/lang/String;)Ljava/lang/String;
++
++    move-result-object p0
++
++    if-eqz p0, :cond_b0
++
++    new-instance v2, Landroid/content/ContentValues;
++
++    invoke-direct {v2}, Landroid/content/ContentValues;-><init>()V
++
++    const-string v3, "mimetype"
++
++    const-string v4, "vnd.android.cursor.item/contact_event"
++
++    invoke-virtual {v2, v3, v4}, Landroid/content/ContentValues;->put(Ljava/lang/String;Ljava/lang/String;)V
++
++    invoke-virtual {v2, v5, p0}, Landroid/content/ContentValues;->put(Ljava/lang/String;Ljava/lang/String;)V
++
++    const/4 p0, 0x3
++
++    invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
++
++    move-result-object p0
++
++    const-string v3, "data2"
++
++    invoke-virtual {v2, v3, p0}, Landroid/content/ContentValues;->put(Ljava/lang/String;Ljava/lang/Integer;)V
++
++    invoke-virtual {v1, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
++
++    :cond_b0
++    const-string p0, "data"
++
++    invoke-virtual {v0, p0, v1}, Landroid/content/Intent;->putParcelableArrayListExtra(Ljava/lang/String;Ljava/util/ArrayList;)Landroid/content/Intent;
++
++    move-result-object p0
++
++    return-object p0
++.end method
++
++.method private static copy(Landroid/app/Activity;Ljava/lang/String;)V
++    .locals 3
++
++    const-class v0, Landroid/content/ClipboardManager;
++
++    invoke-virtual {p0, v0}, Landroid/app/Activity;->getSystemService(Ljava/lang/Class;)Ljava/lang/Object;
++
++    move-result-object p0
++
++    check-cast p0, Landroid/content/ClipboardManager;
++
++    if-eqz p0, :cond_25
++
++    const-string v0, "QR code"
++
++    invoke-static {v0, p1}, Landroid/content/ClipData;->newPlainText(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Landroid/content/ClipData;
++
++    move-result-object p1
++
++    new-instance v0, Landroid/os/PersistableBundle;
++
++    invoke-direct {v0}, Landroid/os/PersistableBundle;-><init>()V
++
++    const-string v1, "android.content.extra.IS_SENSITIVE"
++
++    const/4 v2, 0x1
++
++    invoke-virtual {v0, v1, v2}, Landroid/os/PersistableBundle;->putBoolean(Ljava/lang/String;Z)V
++
++    invoke-virtual {p1}, Landroid/content/ClipData;->getDescription()Landroid/content/ClipDescription;
++
++    move-result-object v1
++
++    invoke-virtual {v1, v0}, Landroid/content/ClipDescription;->setExtras(Landroid/os/PersistableBundle;)V
++
++    invoke-virtual {p0, p1}, Landroid/content/ClipboardManager;->setPrimaryClip(Landroid/content/ClipData;)V
++
++    :cond_25
++    return-void
++.end method
++
++.method private static emailIntent(Lcom/google/zxing/client/result/EmailAddressParsedResult;)Landroid/content/Intent;
++    .locals 4
++
++    invoke-virtual {p0}, Lcom/google/zxing/client/result/EmailAddressParsedResult;->getTos()[Ljava/lang/String;
++
++    move-result-object v0
++
++    const-string v1, "mailto:"
++
++    if-eqz v0, :cond_2a
++
++    array-length v2, v0
++
++    if-nez v2, :cond_c
++
++    goto :goto_2a
++
++    :cond_c
++    const-string v2, ","
++
++    invoke-static {v2, v0}, Ljava/lang/String;->join(Ljava/lang/CharSequence;[Ljava/lang/CharSequence;)Ljava/lang/String;
++
++    move-result-object v2
++
++    const-string v3, "@,"
++
++    invoke-static {v2, v3}, Landroid/net/Uri;->encode(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
++
++    move-result-object v2
++
++    new-instance v3, Ljava/lang/StringBuilder;
++
++    invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
++
++    invoke-virtual {v3, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
++
++    move-result-object v1
++
++    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
++
++    move-result-object v1
++
++    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
++
++    move-result-object v1
++
++    goto :goto_2b
++
++    :cond_2a
++    :goto_2a
++    nop
++
++    :goto_2b
++    invoke-static {v1}, Landroid/net/Uri;->parse(Ljava/lang/String;)Landroid/net/Uri;
++
++    move-result-object v1
++
++    new-instance v2, Landroid/content/Intent;
++
++    const-string v3, "android.intent.action.SENDTO"
++
++    invoke-direct {v2, v3, v1}, Landroid/content/Intent;-><init>(Ljava/lang/String;Landroid/net/Uri;)V
++
++    const-string v1, "android.intent.extra.EMAIL"
++
++    invoke-virtual {v2, v1, v0}, Landroid/content/Intent;->putExtra(Ljava/lang/String;[Ljava/lang/String;)Landroid/content/Intent;
++
++    move-result-object v0
++
++    invoke-virtual {p0}, Lcom/google/zxing/client/result/EmailAddressParsedResult;->getCCs()[Ljava/lang/String;
++
++    move-result-object v1
++
++    const-string v2, "android.intent.extra.CC"
++
++    invoke-virtual {v0, v2, v1}, Landroid/content/Intent;->putExtra(Ljava/lang/String;[Ljava/lang/String;)Landroid/content/Intent;
++
++    move-result-object v0
++
++    invoke-virtual {p0}, Lcom/google/zxing/client/result/EmailAddressParsedResult;->getBCCs()[Ljava/lang/String;
++
++    move-result-object v1
++
++    const-string v2, "android.intent.extra.BCC"
++
++    invoke-virtual {v0, v2, v1}, Landroid/content/Intent;->putExtra(Ljava/lang/String;[Ljava/lang/String;)Landroid/content/Intent;
++
++    move-result-object v0
++
++    invoke-virtual {p0}, Lcom/google/zxing/client/result/EmailAddressParsedResult;->getSubject()Ljava/lang/String;
++
++    move-result-object v1
++
++    const-string v2, "android.intent.extra.SUBJECT"
++
++    invoke-virtual {v0, v2, v1}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Ljava/lang/String;)Landroid/content/Intent;
++
++    move-result-object v0
++
++    invoke-virtual {p0}, Lcom/google/zxing/client/result/EmailAddressParsedResult;->getBody()Ljava/lang/String;
++
++    move-result-object p0
++
++    const-string v1, "android.intent.extra.TEXT"
++
++    invoke-virtual {v0, v1, p0}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Ljava/lang/String;)Landroid/content/Intent;
++
++    move-result-object p0
++
++    return-object p0
++.end method
++
++.method private static first([Ljava/lang/String;)Ljava/lang/String;
++    .locals 1
++
++    if-eqz p0, :cond_a
++
++    array-length v0, p0
++
++    if-nez v0, :cond_6
++
++    goto :goto_a
++
++    :cond_6
++    const/4 v0, 0x0
++
++    aget-object p0, p0, v0
++
++    goto :goto_b
++
++    :cond_a
++    :goto_a
++    const/4 p0, 0x0
++
++    :goto_b
++    return-object p0
++.end method
++
++.method static synthetic lambda$action$2(Landroid/app/Activity;Landroid/content/Intent;Landroid/content/DialogInterface;I)V
++    .locals 0
++
++    const/4 p2, 0x0
++
++    invoke-static {p0, p1, p2}, Lcom/xiaomi/camera/qr/QrResultDialog;->launch(Landroid/app/Activity;Landroid/content/Intent;Z)V
++
++    return-void
++.end method
++
++.method static synthetic lambda$show$0(Landroid/app/Activity;Ljava/lang/String;Landroid/content/DialogInterface;I)V
++    .locals 0
++
++    invoke-static {p0, p1}, Lcom/xiaomi/camera/qr/QrResultDialog;->copy(Landroid/app/Activity;Ljava/lang/String;)V
++
++    return-void
++.end method
++
++.method static synthetic lambda$showWifi$1(Landroid/app/Activity;Landroid/content/Intent;Landroid/content/DialogInterface;I)V
++    .locals 0
++
++    const/4 p2, 0x1
++
++    invoke-static {p0, p1, p2}, Lcom/xiaomi/camera/qr/QrResultDialog;->launch(Landroid/app/Activity;Landroid/content/Intent;Z)V
++
++    return-void
++.end method
++
++.method private static launch(Landroid/app/Activity;Landroid/content/Intent;Z)V
++    .locals 0
++
++    if-eqz p2, :cond_8
++
++    const/16 p2, 0x7166
++
++    :try_start_4
++    invoke-virtual {p0, p1, p2}, Landroid/app/Activity;->startActivityForResult(Landroid/content/Intent;I)V
++
++    goto :goto_b
++
++    :cond_8
++    invoke-virtual {p0, p1}, Landroid/app/Activity;->startActivity(Landroid/content/Intent;)V
++    :try_end_b
++    .catch Landroid/content/ActivityNotFoundException; {:try_start_4 .. :try_end_b} :catch_c
++    .catch Ljava/lang/SecurityException; {:try_start_4 .. :try_end_b} :catch_c
++
++    :goto_b
++    goto :goto_17
++
++    :catch_c
++    move-exception p1
++
++    const-string p1, "No app could handle this QR action"
++
++    const/4 p2, 0x0
++
++    invoke-static {p0, p1, p2}, Landroid/widget/Toast;->makeText(Landroid/content/Context;Ljava/lang/CharSequence;I)Landroid/widget/Toast;
++
++    move-result-object p0
++
++    invoke-virtual {p0}, Landroid/widget/Toast;->show()V
++
++    :goto_17
++    return-void
++.end method
++
++.method private static qr(Ljava/lang/String;)Lcom/google/zxing/Result;
++    .locals 3
++
++    new-instance v0, Lcom/google/zxing/Result;
++
++    const/4 v1, 0x0
++
++    sget-object v2, Lcom/google/zxing/BarcodeFormat;->QR_CODE:Lcom/google/zxing/BarcodeFormat;
++
++    invoke-direct {v0, p0, v1, v1, v2}, Lcom/google/zxing/Result;-><init>(Ljava/lang/String;[B[Lcom/google/zxing/ResultPoint;Lcom/google/zxing/BarcodeFormat;)V
++
++    return-object v0
++.end method
++
++.method public static show(Landroid/app/Activity;Ljava/lang/String;)V
++    .locals 7
++
++    invoke-static {p1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
++
++    move-result v0
++
++    if-nez v0, :cond_11f
++
++    invoke-virtual {p0}, Landroid/app/Activity;->isFinishing()Z
++
++    move-result v0
++
++    if-nez v0, :cond_11f
++
++    invoke-virtual {p0}, Landroid/app/Activity;->isDestroyed()Z
++
++    move-result v0
++
++    if-eqz v0, :cond_14
++
++    goto/16 :goto_11f
++
++    :cond_14
++    const-string v0, "\ufeff"
++
++    invoke-virtual {p1, v0}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
++
++    move-result v0
++
++    if-eqz v0, :cond_23
++
++    const/4 v0, 0x1
++
++    invoke-virtual {p1, v0}, Ljava/lang/String;->substring(I)Ljava/lang/String;
++
++    move-result-object v0
++
++    move-object v1, v0
++
++    goto :goto_24
++
++    :cond_23
++    move-object v1, p1
++
++    :goto_24
++    const/4 v5, 0x0
++
++    const/4 v6, 0x5
++
++    const/4 v2, 0x1
++
++    const/4 v3, 0x0
++
++    const-string v4, "WIFI:"
++
++    invoke-virtual/range {v1 .. v6}, Ljava/lang/String;->regionMatches(ZILjava/lang/String;II)Z
++
++    move-result v0
++
++    if-eqz v0, :cond_34
++
++    invoke-static {p0, v1}, Lcom/xiaomi/camera/qr/QrResultDialog;->showWifi(Landroid/app/Activity;Ljava/lang/String;)V
++
++    return-void
++
++    :cond_34
++    invoke-static {v1}, Lcom/xiaomi/camera/qr/QrResultDialog;->qr(Ljava/lang/String;)Lcom/google/zxing/Result;
++
++    move-result-object v0
++
++    invoke-static {v0}, Lcom/google/zxing/client/result/ResultParser;->parseResult(Lcom/google/zxing/Result;)Lcom/google/zxing/client/result/ParsedResult;
++
++    move-result-object v0
++
++    const-string v1, "QR code"
++
++    invoke-static {p0, v1}, Lcom/xiaomi/camera/qr/QrResultDialog;->baseDialog(Landroid/app/Activity;Ljava/lang/String;)Landroid/app/AlertDialog$Builder;
++
++    move-result-object v1
++
++    invoke-virtual {v0}, Lcom/google/zxing/client/result/ParsedResult;->getDisplayResult()Ljava/lang/String;
++
++    move-result-object v2
++
++    invoke-virtual {v1, v2}, Landroid/app/AlertDialog$Builder;->setMessage(Ljava/lang/CharSequence;)Landroid/app/AlertDialog$Builder;
++
++    move-result-object v1
++
++    new-instance v2, Lcom/xiaomi/camera/qr/QrResultDialog$0;
++
++    invoke-direct {v2, p0, p1}, Lcom/xiaomi/camera/qr/QrResultDialog$0;-><init>(Landroid/app/Activity;Ljava/lang/String;)V
++
++    const v3, 0x1040001
++
++    invoke-virtual {v1, v3, v2}, Landroid/app/AlertDialog$Builder;->setNeutralButton(ILandroid/content/DialogInterface$OnClickListener;)Landroid/app/AlertDialog$Builder;
++
++    move-result-object v1
++
++    instance-of v2, v0, Lcom/google/zxing/client/result/AddressBookParsedResult;
++
++    if-eqz v2, :cond_6c
++
++    const-string p1, "Contact"
++
++    invoke-virtual {v1, p1}, Landroid/app/AlertDialog$Builder;->setTitle(Ljava/lang/CharSequence;)Landroid/app/AlertDialog$Builder;
++
++    check-cast v0, Lcom/google/zxing/client/result/AddressBookParsedResult;
++
++    invoke-static {v0}, Lcom/xiaomi/camera/qr/QrResultDialog;->contactIntent(Lcom/google/zxing/client/result/AddressBookParsedResult;)Landroid/content/Intent;
++
++    move-result-object p1
++
++    const-string v0, "Add contact"
++
++    invoke-static {v1, p0, v0, p1}, Lcom/xiaomi/camera/qr/QrResultDialog;->action(Landroid/app/AlertDialog$Builder;Landroid/app/Activity;Ljava/lang/String;Landroid/content/Intent;)V
++
++    goto/16 :goto_11b
++
++    :cond_6c
++    instance-of v2, v0, Lcom/google/zxing/client/result/EmailAddressParsedResult;
++
++    if-eqz v2, :cond_82
++
++    const-string p1, "Email"
++
++    invoke-virtual {v1, p1}, Landroid/app/AlertDialog$Builder;->setTitle(Ljava/lang/CharSequence;)Landroid/app/AlertDialog$Builder;
++
++    check-cast v0, Lcom/google/zxing/client/result/EmailAddressParsedResult;
++
++    invoke-static {v0}, Lcom/xiaomi/camera/qr/QrResultDialog;->emailIntent(Lcom/google/zxing/client/result/EmailAddressParsedResult;)Landroid/content/Intent;
++
++    move-result-object p1
++
++    const-string v0, "Compose email"
++
++    invoke-static {v1, p0, v0, p1}, Lcom/xiaomi/camera/qr/QrResultDialog;->action(Landroid/app/AlertDialog$Builder;Landroid/app/Activity;Ljava/lang/String;Landroid/content/Intent;)V
++
++    goto/16 :goto_11b
++
++    :cond_82
++    instance-of v2, v0, Lcom/google/zxing/client/result/SMSParsedResult;
++
++    if-eqz v2, :cond_98
++
++    const-string p1, "Text message"
++
++    invoke-virtual {v1, p1}, Landroid/app/AlertDialog$Builder;->setTitle(Ljava/lang/CharSequence;)Landroid/app/AlertDialog$Builder;
++
++    check-cast v0, Lcom/google/zxing/client/result/SMSParsedResult;
++
++    invoke-static {v0}, Lcom/xiaomi/camera/qr/QrResultDialog;->smsIntent(Lcom/google/zxing/client/result/SMSParsedResult;)Landroid/content/Intent;
++
++    move-result-object p1
++
++    const-string v0, "Compose message"
++
++    invoke-static {v1, p0, v0, p1}, Lcom/xiaomi/camera/qr/QrResultDialog;->action(Landroid/app/AlertDialog$Builder;Landroid/app/Activity;Ljava/lang/String;Landroid/content/Intent;)V
++
++    goto/16 :goto_11b
++
++    :cond_98
++    instance-of v2, v0, Lcom/google/zxing/client/result/TelParsedResult;
++
++    if-eqz v2, :cond_bb
++
++    const-string p1, "Phone number"
++
++    invoke-virtual {v1, p1}, Landroid/app/AlertDialog$Builder;->setTitle(Ljava/lang/CharSequence;)Landroid/app/AlertDialog$Builder;
++
++    check-cast v0, Lcom/google/zxing/client/result/TelParsedResult;
++
++    invoke-virtual {v0}, Lcom/google/zxing/client/result/TelParsedResult;->getNumber()Ljava/lang/String;
++
++    move-result-object p1
++
++    new-instance v0, Landroid/content/Intent;
++
++    const-string v2, "tel"
++
++    const/4 v3, 0x0
++
++    invoke-static {v2, p1, v3}, Landroid/net/Uri;->fromParts(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Landroid/net/Uri;
++
++    move-result-object p1
++
++    const-string v2, "android.intent.action.DIAL"
++
++    invoke-direct {v0, v2, p1}, Landroid/content/Intent;-><init>(Ljava/lang/String;Landroid/net/Uri;)V
++
++    const-string p1, "Dial"
++
++    invoke-static {v1, p0, p1, v0}, Lcom/xiaomi/camera/qr/QrResultDialog;->action(Landroid/app/AlertDialog$Builder;Landroid/app/Activity;Ljava/lang/String;Landroid/content/Intent;)V
++
++    goto :goto_11b
++
++    :cond_bb
++    instance-of v2, v0, Lcom/google/zxing/client/result/GeoParsedResult;
++
++    const-string v3, "android.intent.action.VIEW"
++
++    if-eqz v2, :cond_db
++
++    const-string p1, "Location"
++
++    invoke-virtual {v1, p1}, Landroid/app/AlertDialog$Builder;->setTitle(Ljava/lang/CharSequence;)Landroid/app/AlertDialog$Builder;
++
++    check-cast v0, Lcom/google/zxing/client/result/GeoParsedResult;
++
++    invoke-virtual {v0}, Lcom/google/zxing/client/result/GeoParsedResult;->getGeoURI()Ljava/lang/String;
++
++    move-result-object p1
++
++    invoke-static {p1}, Landroid/net/Uri;->parse(Ljava/lang/String;)Landroid/net/Uri;
++
++    move-result-object p1
++
++    new-instance v0, Landroid/content/Intent;
++
++    invoke-direct {v0, v3, p1}, Landroid/content/Intent;-><init>(Ljava/lang/String;Landroid/net/Uri;)V
++
++    const-string p1, "Open map"
++
++    invoke-static {v1, p0, p1, v0}, Lcom/xiaomi/camera/qr/QrResultDialog;->action(Landroid/app/AlertDialog$Builder;Landroid/app/Activity;Ljava/lang/String;Landroid/content/Intent;)V
++
++    goto :goto_11b
++
++    :cond_db
++    instance-of v2, v0, Lcom/google/zxing/client/result/CalendarParsedResult;
++
++    if-eqz v2, :cond_f0
++
++    const-string p1, "Calendar event"
++
++    invoke-virtual {v1, p1}, Landroid/app/AlertDialog$Builder;->setTitle(Ljava/lang/CharSequence;)Landroid/app/AlertDialog$Builder;
++
++    check-cast v0, Lcom/google/zxing/client/result/CalendarParsedResult;
++
++    invoke-static {v0}, Lcom/xiaomi/camera/qr/QrResultDialog;->calendarIntent(Lcom/google/zxing/client/result/CalendarParsedResult;)Landroid/content/Intent;
++
++    move-result-object p1
++
++    const-string v0, "Add event"
++
++    invoke-static {v1, p0, v0, p1}, Lcom/xiaomi/camera/qr/QrResultDialog;->action(Landroid/app/AlertDialog$Builder;Landroid/app/Activity;Ljava/lang/String;Landroid/content/Intent;)V
++
++    goto :goto_11b
++
++    :cond_f0
++    instance-of v2, v0, Lcom/google/zxing/client/result/URIParsedResult;
++
++    if-eqz v2, :cond_11b
++
++    check-cast v0, Lcom/google/zxing/client/result/URIParsedResult;
++
++    invoke-virtual {v0}, Lcom/google/zxing/client/result/URIParsedResult;->getURI()Ljava/lang/String;
++
++    move-result-object v0
++
++    invoke-static {v0}, Lcom/xiaomi/camera/qr/QrResultDialog;->webLink(Ljava/lang/String;)Landroid/net/Uri;
++
++    move-result-object v0
++
++    if-eqz v0, :cond_118
++
++    invoke-virtual {v0}, Landroid/net/Uri;->toString()Ljava/lang/String;
++
++    move-result-object p1
++
++    invoke-virtual {v1, p1}, Landroid/app/AlertDialog$Builder;->setMessage(Ljava/lang/CharSequence;)Landroid/app/AlertDialog$Builder;
++
++    new-instance p1, Landroid/content/Intent;
++
++    invoke-direct {p1, v3, v0}, Landroid/content/Intent;-><init>(Ljava/lang/String;Landroid/net/Uri;)V
++
++    const-string v0, "android.intent.category.BROWSABLE"
++
++    invoke-virtual {p1, v0}, Landroid/content/Intent;->addCategory(Ljava/lang/String;)Landroid/content/Intent;
++
++    move-result-object p1
++
++    const-string v0, "Open link"
++
++    invoke-static {v1, p0, v0, p1}, Lcom/xiaomi/camera/qr/QrResultDialog;->action(Landroid/app/AlertDialog$Builder;Landroid/app/Activity;Ljava/lang/String;Landroid/content/Intent;)V
++
++    goto :goto_11b
++
++    :cond_118
++    invoke-virtual {v1, p1}, Landroid/app/AlertDialog$Builder;->setMessage(Ljava/lang/CharSequence;)Landroid/app/AlertDialog$Builder;
++
++    :cond_11b
++    :goto_11b
++    invoke-virtual {v1}, Landroid/app/AlertDialog$Builder;->show()Landroid/app/AlertDialog;
++
++    return-void
++
++    :cond_11f
++    :goto_11f
++    return-void
++.end method
++
++.method private static showWifi(Landroid/app/Activity;Ljava/lang/String;)V
++    .locals 4
++
++    new-instance v0, Lcom/google/zxing/client/result/WifiResultParser;
++
++    invoke-direct {v0}, Lcom/google/zxing/client/result/WifiResultParser;-><init>()V
++
++    const/4 v1, 0x5
++
++    invoke-virtual {p1, v1}, Ljava/lang/String;->substring(I)Ljava/lang/String;
++
++    move-result-object p1
++
++    new-instance v1, Ljava/lang/StringBuilder;
++
++    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
++
++    const-string v2, "WIFI:"
++
++    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
++
++    move-result-object v1
++
++    invoke-virtual {v1, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
++
++    move-result-object p1
++
++    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
++
++    move-result-object p1
++
++    invoke-static {p1}, Lcom/xiaomi/camera/qr/QrResultDialog;->qr(Ljava/lang/String;)Lcom/google/zxing/Result;
++
++    move-result-object p1
++
++    invoke-virtual {v0, p1}, Lcom/google/zxing/client/result/WifiResultParser;->parse(Lcom/google/zxing/Result;)Lcom/google/zxing/client/result/WifiParsedResult;
++
++    move-result-object p1
++
++    const-string v0, "Wi-Fi network"
++
++    invoke-static {p0, v0}, Lcom/xiaomi/camera/qr/QrResultDialog;->baseDialog(Landroid/app/Activity;Ljava/lang/String;)Landroid/app/AlertDialog$Builder;
++
++    move-result-object v0
++
++    if-eqz p1, :cond_9a
++
++    invoke-virtual {p1}, Lcom/google/zxing/client/result/WifiParsedResult;->getSsid()Ljava/lang/String;
++
++    move-result-object v1
++
++    invoke-static {v1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
++
++    move-result v1
++
++    if-eqz v1, :cond_38
++
++    goto :goto_9a
++
++    :cond_38
++    invoke-virtual {p1}, Lcom/google/zxing/client/result/WifiParsedResult;->getSsid()Ljava/lang/String;
++
++    move-result-object v1
++
++    invoke-virtual {v0, v1}, Landroid/app/AlertDialog$Builder;->setMessage(Ljava/lang/CharSequence;)Landroid/app/AlertDialog$Builder;
++
++    invoke-static {p1}, Lcom/xiaomi/camera/qr/QrResultDialog;->wifiSuggestion(Lcom/google/zxing/client/result/WifiParsedResult;)Landroid/net/wifi/WifiNetworkSuggestion;
++
++    move-result-object v1
++
++    const-string v2, "com.android.settings"
++
++    if-nez v1, :cond_72
++
++    invoke-virtual {p1}, Lcom/google/zxing/client/result/WifiParsedResult;->getSsid()Ljava/lang/String;
++
++    move-result-object p1
++
++    new-instance v1, Ljava/lang/StringBuilder;
++
++    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
++
++    invoke-virtual {v1, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
++
++    move-result-object p1
++
++    const-string v1, "\n\nUnsupported or invalid Wi-Fi settings."
++
++    invoke-virtual {p1, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
++
++    move-result-object p1
++
++    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
++
++    move-result-object p1
++
++    invoke-virtual {v0, p1}, Landroid/app/AlertDialog$Builder;->setMessage(Ljava/lang/CharSequence;)Landroid/app/AlertDialog$Builder;
++
++    new-instance p1, Landroid/content/Intent;
++
++    const-string v1, "android.settings.WIFI_SETTINGS"
++
++    invoke-direct {p1, v1}, Landroid/content/Intent;-><init>(Ljava/lang/String;)V
++
++    invoke-virtual {p1, v2}, Landroid/content/Intent;->setPackage(Ljava/lang/String;)Landroid/content/Intent;
++
++    move-result-object p1
++
++    const-string v1, "Open Wi-Fi settings"
++
++    invoke-static {v0, p0, v1, p1}, Lcom/xiaomi/camera/qr/QrResultDialog;->action(Landroid/app/AlertDialog$Builder;Landroid/app/Activity;Ljava/lang/String;Landroid/content/Intent;)V
++
++    goto :goto_96
++
++    :cond_72
++    new-instance p1, Ljava/util/ArrayList;
++
++    const/4 v3, 0x1
++
++    invoke-direct {p1, v3}, Ljava/util/ArrayList;-><init>(I)V
++
++    invoke-virtual {p1, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
++
++    new-instance v1, Landroid/content/Intent;
++
++    const-string v3, "android.settings.WIFI_ADD_NETWORKS"
++
++    invoke-direct {v1, v3}, Landroid/content/Intent;-><init>(Ljava/lang/String;)V
++
++    invoke-virtual {v1, v2}, Landroid/content/Intent;->setPackage(Ljava/lang/String;)Landroid/content/Intent;
++
++    move-result-object v1
++
++    const-string v2, "android.provider.extra.WIFI_NETWORK_LIST"
++
++    invoke-virtual {v1, v2, p1}, Landroid/content/Intent;->putParcelableArrayListExtra(Ljava/lang/String;Ljava/util/ArrayList;)Landroid/content/Intent;
++
++    move-result-object p1
++
++    new-instance v1, Lcom/xiaomi/camera/qr/QrResultDialog$2;
++
++    invoke-direct {v1, p0, p1}, Lcom/xiaomi/camera/qr/QrResultDialog$2;-><init>(Landroid/app/Activity;Landroid/content/Intent;)V
++
++    const-string p0, "Join Wi-Fi"
++
++    invoke-virtual {v0, p0, v1}, Landroid/app/AlertDialog$Builder;->setPositiveButton(Ljava/lang/CharSequence;Landroid/content/DialogInterface$OnClickListener;)Landroid/app/AlertDialog$Builder;
++
++    :goto_96
++    invoke-virtual {v0}, Landroid/app/AlertDialog$Builder;->show()Landroid/app/AlertDialog;
++
++    return-void
++
++    :cond_9a
++    :goto_9a
++    const-string p0, "This code does not contain a valid network name."
++
++    invoke-virtual {v0, p0}, Landroid/app/AlertDialog$Builder;->setMessage(Ljava/lang/CharSequence;)Landroid/app/AlertDialog$Builder;
++
++    move-result-object p0
++
++    invoke-virtual {p0}, Landroid/app/AlertDialog$Builder;->show()Landroid/app/AlertDialog;
++
++    return-void
++.end method
++
++.method private static smsIntent(Lcom/google/zxing/client/result/SMSParsedResult;)Landroid/content/Intent;
++    .locals 4
++
++    new-instance v0, Landroid/content/Intent;
++
++    invoke-virtual {p0}, Lcom/google/zxing/client/result/SMSParsedResult;->getNumbers()[Ljava/lang/String;
++
++    move-result-object v1
++
++    const-string v2, ";"
++
++    invoke-static {v2, v1}, Ljava/lang/String;->join(Ljava/lang/CharSequence;[Ljava/lang/CharSequence;)Ljava/lang/String;
++
++    move-result-object v1
++
++    const-string v2, "smsto"
++
++    const/4 v3, 0x0
++
++    invoke-static {v2, v1, v3}, Landroid/net/Uri;->fromParts(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Landroid/net/Uri;
++
++    move-result-object v1
++
++    const-string v2, "android.intent.action.SENDTO"
++
++    invoke-direct {v0, v2, v1}, Landroid/content/Intent;-><init>(Ljava/lang/String;Landroid/net/Uri;)V
++
++    invoke-virtual {p0}, Lcom/google/zxing/client/result/SMSParsedResult;->getBody()Ljava/lang/String;
++
++    move-result-object p0
++
++    const-string v1, "sms_body"
++
++    invoke-virtual {v0, v1, p0}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Ljava/lang/String;)Landroid/content/Intent;
++
++    move-result-object p0
++
++    return-object p0
++.end method
++
++.method private static webLink(Ljava/lang/String;)Landroid/net/Uri;
++    .locals 2
++
++    invoke-virtual {p0}, Ljava/lang/String;->trim()Ljava/lang/String;
++
++    move-result-object p0
++
++    invoke-static {p0}, Landroid/net/Uri;->parse(Ljava/lang/String;)Landroid/net/Uri;
++
++    move-result-object p0
++
++    invoke-virtual {p0}, Landroid/net/Uri;->normalizeScheme()Landroid/net/Uri;
++
++    move-result-object p0
++
++    invoke-virtual {p0}, Landroid/net/Uri;->getScheme()Ljava/lang/String;
++
++    move-result-object v0
++
++    const-string v1, "https"
++
++    invoke-virtual {v1, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
++
++    move-result v1
++
++    if-nez v1, :cond_20
++
++    const-string v1, "http"
++
++    invoke-virtual {v1, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
++
++    move-result v0
++
++    if-eqz v0, :cond_31
++
++    :cond_20
++    invoke-virtual {p0}, Landroid/net/Uri;->getHost()Ljava/lang/String;
++
++    move-result-object v0
++
++    invoke-static {v0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
++
++    move-result v0
++
++    if-nez v0, :cond_31
++
++    invoke-virtual {p0}, Landroid/net/Uri;->getUserInfo()Ljava/lang/String;
++
++    move-result-object v0
++
++    if-nez v0, :cond_31
++
++    return-object p0
++
++    :cond_31
++    const/4 p0, 0x0
++
++    return-object p0
++.end method
++
++.method private static wifiSuggestion(Lcom/google/zxing/client/result/WifiParsedResult;)Landroid/net/wifi/WifiNetworkSuggestion;
++    .locals 5
++
++    invoke-virtual {p0}, Lcom/google/zxing/client/result/WifiParsedResult;->getPassword()Ljava/lang/String;
++
++    move-result-object v0
++
++    invoke-virtual {p0}, Lcom/google/zxing/client/result/WifiParsedResult;->getNetworkEncryption()Ljava/lang/String;
++
++    move-result-object v1
++
++    const/4 v2, 0x0
++
++    if-nez v1, :cond_c
++
++    return-object v2
++
++    :cond_c
++    invoke-virtual {v1}, Ljava/lang/String;->trim()Ljava/lang/String;
++
++    move-result-object v1
++
++    sget-object v3, Ljava/util/Locale;->ROOT:Ljava/util/Locale;
++
++    invoke-virtual {v1, v3}, Ljava/lang/String;->toUpperCase(Ljava/util/Locale;)Ljava/lang/String;
++
++    move-result-object v1
++
++    :try_start_16
++    new-instance v3, Landroid/net/wifi/WifiNetworkSuggestion$Builder;
++
++    invoke-direct {v3}, Landroid/net/wifi/WifiNetworkSuggestion$Builder;-><init>()V
++
++    invoke-virtual {p0}, Lcom/google/zxing/client/result/WifiParsedResult;->getSsid()Ljava/lang/String;
++
++    move-result-object v4
++
++    invoke-virtual {v3, v4}, Landroid/net/wifi/WifiNetworkSuggestion$Builder;->setSsid(Ljava/lang/String;)Landroid/net/wifi/WifiNetworkSuggestion$Builder;
++
++    move-result-object v3
++
++    invoke-virtual {p0}, Lcom/google/zxing/client/result/WifiParsedResult;->isHidden()Z
++
++    move-result p0
++
++    invoke-virtual {v3, p0}, Landroid/net/wifi/WifiNetworkSuggestion$Builder;->setIsHiddenSsid(Z)Landroid/net/wifi/WifiNetworkSuggestion$Builder;
++
++    move-result-object p0
++
++    invoke-virtual {v1}, Ljava/lang/String;->hashCode()I
++
++    move-result v3
++
++    const/4 v4, 0x1
++
++    sparse-switch v3, :sswitch_data_cc
++
++    :cond_33
++    goto :goto_84
++
++    :sswitch_34
++    const-string v3, "WPA3-SAE"
++
++    invoke-virtual {v1, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
++
++    move-result v1
++
++    if-eqz v1, :cond_33
++
++    const/4 v1, 0x7
++
++    goto :goto_85
++
++    :sswitch_3e
++    const-string v3, "WPA2-PSK"
++
++    invoke-virtual {v1, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
++
++    move-result v1
++
++    if-eqz v1, :cond_33
++
++    const/4 v1, 0x4
++
++    goto :goto_85
++
++    :sswitch_48
++    const-string v3, "WPA3"
++
++    invoke-virtual {v1, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
++
++    move-result v1
++
++    if-eqz v1, :cond_33
++
++    const/4 v1, 0x6
++
++    goto :goto_85
++
++    :sswitch_52
++    const-string v3, "WPA2"
++
++    invoke-virtual {v1, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
++
++    move-result v1
++
++    if-eqz v1, :cond_33
++
++    const/4 v1, 0x3
++
++    goto :goto_85
++
++    :sswitch_5c
++    const-string v3, "WPA"
++
++    invoke-virtual {v1, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
++
++    move-result v1
++
++    if-eqz v1, :cond_33
++
++    const/4 v1, 0x2
++
++    goto :goto_85
++
++    :sswitch_66
++    const-string v3, "SAE"
++
++    invoke-virtual {v1, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
++
++    move-result v1
++
++    if-eqz v1, :cond_33
++
++    const/4 v1, 0x5
++
++    goto :goto_85
++
++    :sswitch_70
++    const-string v3, "OWE"
++
++    invoke-virtual {v1, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
++
++    move-result v1
++
++    if-eqz v1, :cond_33
++
++    move v1, v4
++
++    goto :goto_85
++
++    :sswitch_7a
++    const-string v3, "NOPASS"
++
++    invoke-virtual {v1, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
++
++    move-result v1
++
++    if-eqz v1, :cond_33
++
++    const/4 v1, 0x0
++
++    goto :goto_85
++
++    :goto_84
++    const/4 v1, -0x1
++
++    :goto_85
++    const/16 v3, 0x3f
++
++    packed-switch v1, :pswitch_data_ee
++
++    return-object v2
++
++    :pswitch_8b
++    invoke-static {v0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
++
++    move-result v1
++
++    if-nez v1, :cond_9c
++
++    invoke-virtual {v0}, Ljava/lang/String;->length()I
++
++    move-result v1
++
++    if-le v1, v3, :cond_98
++
++    goto :goto_9c
++
++    :cond_98
++    invoke-virtual {p0, v0}, Landroid/net/wifi/WifiNetworkSuggestion$Builder;->setWpa3Passphrase(Ljava/lang/String;)Landroid/net/wifi/WifiNetworkSuggestion$Builder;
++
++    goto :goto_c5
++
++    :cond_9c
++    :goto_9c
++    return-object v2
++
++    :pswitch_9d
++    if-eqz v0, :cond_b2
++
++    invoke-virtual {v0}, Ljava/lang/String;->length()I
++
++    move-result v1
++
++    const/16 v4, 0x8
++
++    if-lt v1, v4, :cond_b2
++
++    invoke-virtual {v0}, Ljava/lang/String;->length()I
++
++    move-result v1
++
++    if-le v1, v3, :cond_ae
++
++    goto :goto_b2
++
++    :cond_ae
++    invoke-virtual {p0, v0}, Landroid/net/wifi/WifiNetworkSuggestion$Builder;->setWpa2Passphrase(Ljava/lang/String;)Landroid/net/wifi/WifiNetworkSuggestion$Builder;
++
++    goto :goto_c5
++
++    :cond_b2
++    :goto_b2
++    return-object v2
++
++    :pswitch_b3
++    invoke-static {v0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
++
++    move-result v0
++
++    if-nez v0, :cond_ba
++
++    return-object v2
++
++    :cond_ba
++    invoke-virtual {p0, v4}, Landroid/net/wifi/WifiNetworkSuggestion$Builder;->setIsEnhancedOpen(Z)Landroid/net/wifi/WifiNetworkSuggestion$Builder;
++
++    goto :goto_c5
++
++    :pswitch_be
++    invoke-static {v0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
++
++    move-result v0
++
++    if-nez v0, :cond_c5
++
++    return-object v2
++
++    :cond_c5
++    :goto_c5
++    invoke-virtual {p0}, Landroid/net/wifi/WifiNetworkSuggestion$Builder;->build()Landroid/net/wifi/WifiNetworkSuggestion;
++
++    move-result-object p0
++    :try_end_c9
++    .catch Ljava/lang/IllegalArgumentException; {:try_start_16 .. :try_end_c9} :catch_ca
++    .catch Ljava/lang/IllegalStateException; {:try_start_16 .. :try_end_c9} :catch_ca
++
++    return-object p0
++
++    :catch_ca
++    move-exception p0
++
++    return-object v2
++
++    :sswitch_data_cc
++    .sparse-switch
++        -0x766762ae -> :sswitch_7a
++        0x1335d -> :sswitch_70
++        0x13fb7 -> :sswitch_66
++        0x15088 -> :sswitch_5c
++        0x28c0aa -> :sswitch_52
++        0x28c0ab -> :sswitch_48
++        0x473a0705 -> :sswitch_3e
++        0x47482795 -> :sswitch_34
++    .end sparse-switch
++
++    :pswitch_data_ee
++    .packed-switch 0x0
++        :pswitch_be
++        :pswitch_b3
++        :pswitch_9d
++        :pswitch_9d
++        :pswitch_9d
++        :pswitch_8b
++        :pswitch_8b
++        :pswitch_8b
++    .end packed-switch
+ .end method
